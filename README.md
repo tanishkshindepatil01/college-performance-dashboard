@@ -6,7 +6,7 @@ A SQL and Power BI project that shows how students are doing, who may need suppo
 
 ![Overview page](powerbi_images/1_overview.png)
 
-**[Read the 7-page report](College_Performance_Dashboard_Report.pdf)** · [User guide](docs/user_guide.md) · [SQL scripts](sql) · [DAX measures](powerbi/model_measures.tmdl)
+**[Read the 7-page report](report/College_Performance_Dashboard_Report.pdf)** · [User guide](docs/user_guide.md) · [SQL scripts](sql) · [DAX measures](powerbi/model_measures.tmdl)
 
 ## Key findings
 
@@ -83,6 +83,7 @@ One error was found by reading the finished report. Late work on Course BBB seem
 
 | Folder | What is in it |
 |---|---|
+| `report/` | The 7-page PDF report and a slide version |
 | `sql/` | Scripts to load, check, clean, model, reconcile and export the data |
 | `data/clean/` | The 11 clean CSV files used by Power BI |
 | `powerbi/` | Power Query code, DAX measures, DAX tests and the report file |
