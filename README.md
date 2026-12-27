@@ -83,13 +83,13 @@ One error was found by reading the finished report. Late work on Course BBB seem
 
 | Folder | What is in it |
 |---|---|
-| `report/` | The 7-page PDF report and a slide version |
+| `report/` | The 7-page PDF report |
 | `sql/` | Scripts to load, check, clean, model, reconcile and export the data |
 | `data/clean/` | The 11 clean CSV files used by Power BI |
 | `powerbi/` | Power Query code, DAX measures, DAX tests and the report file |
 | `powerbi_images/` | Pictures of the five report pages |
 | `diagrams/` | Pipeline and star schema |
-| `docs/` | User guide and the source of the PDF report |
+| `docs/` | User guide |
 
 ## How to run
 
