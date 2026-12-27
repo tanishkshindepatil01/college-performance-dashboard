@@ -1,0 +1,23 @@
+EVALUATE
+UNION(
+ ROW("m","Students","v",[Students]),
+ ROW("m","Enrolments","v",[Enrolments]),
+ ROW("m","Pass Rate","v",[Pass Rate]),
+ ROW("m","Withdrawal Rate","v",[Withdrawal Rate]),
+ ROW("m","Pass Rate of Finishers","v",[Pass Rate of Finishers]),
+ ROW("m","Average Score","v",[Average Score]),
+ ROW("m","Late Rate","v",[Late Submission Rate]),
+ ROW("m","Active wk6","v",[Active at Week 6]),
+ ROW("m","High Risk","v",[High Risk Students]),
+ ROW("m","Clicks per Enrolment","v",[Clicks per Enrolment]),
+ ROW("m","Clicks Withdrawn wk5","v",CALCULATE([Clicks per Enrolment],fact_enrolment[final_result]="Withdrawn",dim_week[week_key]=5)),
+ ROW("m","Pass BBB Oct2014","v",CALCULATE([Pass Rate],dim_course[course_code]="BBB",dim_course_start[start_code]="2014J")),
+ ROW("m","Change BBB Oct2014","v",CALCULATE([Pass Rate Change],dim_course[course_code]="BBB",dim_course_start[start_code]="2014J")),
+ ROW("m","Score CCC","v",CALCULATE([Average Score],dim_course[course_code]="CCC")),
+ ROW("m","Flagged","v",[Rows Flagged]),
+ ROW("m","Checks With Issues","v",[Checks With Issues]),
+ ROW("m","Nat 2025","v",CALCULATE([National Learners],fact_national_fe[year_start]=2025)),
+ ROW("m","FE Coll 2025","v",CALCULATE([FE College Learners],fact_national_fe[year_start]=2025)),
+ ROW("m","SW 2025","v",CALCULATE([South West Learners],fact_national_fe[year_start]=2025)),
+ ROW("m","Nat L2 2025","v",CALCULATE([National Learners by Level],fact_national_fe[year_start]=2025,fact_national_fe[level]="Level 2"))
+)

@@ -1,0 +1,20 @@
+check_id,check_name,table_name,severity,severity_order,rows_tested,rows_failed,percent_failed,action_taken
+Q01,Same student enrolled twice on one course run,student_info,Critical,1,32593,0,0.000,Stop and investigate. None found in this load
+Q02,Enrolment has no registration record,student_info,Critical,1,32593,0,0.000,Stop and investigate. None found in this load
+Q03,Assessment result has no matching enrolment or assessment,student_assessment,Critical,1,173912,0,0.000,Stop and investigate. None found in this load
+Q04,Score is not a number from 0 to 100,student_assessment,Critical,1,173912,0,0.000,Stop and investigate. None found in this load
+Q05,Online activity has no matching enrolment or page,student_vle,Critical,1,10655280,0,0.000,Stop and investigate. None found in this load
+Q06,"Result, gender or disability code is not recognised",student_info,Critical,1,32593,0,0.000,Stop and investigate. None found in this load
+Q07,Student left before they registered,student_registration,Critical,1,32593,0,0.000,Stop and investigate. None found in this load
+Q08,Withdrawn student has no leaving date,student_info,Warning,2,32593,93,0.285,Kept. Leaving date left blank
+Q09,Leaving date given but result is not Withdrawn,student_info,Warning,2,32593,9,0.028,Kept. Final result treated as correct
+Q10,Registration date is missing,student_registration,Warning,2,32593,45,0.138,Kept. Date left blank
+Q11,Submitted work has no score,student_assessment,Warning,2,173912,173,0.099,Kept as submitted. Left out of averages
+Q12,Deprivation band is written in a different format,student_info,Warning,2,32593,3516,10.788,Fixed: 10-20 changed to 10-20%
+Q13,Assessment weights do not add up to 100,assessments,Warning,2,206,31,15.049,Kept. No weighted average is calculated
+Q14,Work submitted after the course ended,student_assessment,Warning,2,173912,85,0.049,Kept and flagged
+Q15,Online activity recorded after the student left,student_vle,Warning,2,10655280,29440,0.276,Kept. Counted in its own column
+Q16,Deprivation band is missing,student_info,Information,3,32593,1111,3.409,Shown as Unknown
+Q17,Exam date is missing,assessments,Information,3,206,11,5.340,"Course end date used and flagged, as the data guide says"
+Q18,Online activity rows that are exactly the same,student_vle,Information,3,10655280,787170,7.388,Kept and added up. The source has no ID to prove they are errors
+Q19,"Every student is late, so the due date looks wrong",assessments,Warning,2,206,28,13.592,Late work is only counted for tutor marked assignments

@@ -1,0 +1,207 @@
+assessment_key,course_code,start_name,assessment_type,assessment_type_name,due_day,due_week,is_due_day_estimated,weight
+1752,AAA,Oct 2013,TMA,Tutor marked,19,3,0,10.00
+1753,AAA,Oct 2013,TMA,Tutor marked,54,8,0,20.00
+1754,AAA,Oct 2013,TMA,Tutor marked,117,17,0,20.00
+1755,AAA,Oct 2013,TMA,Tutor marked,166,24,0,20.00
+1756,AAA,Oct 2013,TMA,Tutor marked,215,31,0,30.00
+1757,AAA,Oct 2013,Exam,Exam,268,39,1,100.00
+1758,AAA,Oct 2014,TMA,Tutor marked,19,3,0,10.00
+1759,AAA,Oct 2014,TMA,Tutor marked,54,8,0,20.00
+1760,AAA,Oct 2014,TMA,Tutor marked,117,17,0,20.00
+1761,AAA,Oct 2014,TMA,Tutor marked,166,24,0,20.00
+1762,AAA,Oct 2014,TMA,Tutor marked,215,31,0,30.00
+1763,AAA,Oct 2014,Exam,Exam,269,39,1,100.00
+14984,BBB,Feb 2013,TMA,Tutor marked,19,3,0,5.00
+14985,BBB,Feb 2013,TMA,Tutor marked,47,7,0,18.00
+14986,BBB,Feb 2013,TMA,Tutor marked,89,13,0,18.00
+14987,BBB,Feb 2013,TMA,Tutor marked,124,18,0,18.00
+14988,BBB,Feb 2013,TMA,Tutor marked,159,23,0,18.00
+14989,BBB,Feb 2013,TMA,Tutor marked,187,27,0,18.00
+14990,BBB,Feb 2013,Exam,Exam,240,35,1,100.00
+14991,BBB,Feb 2013,CMA,Computer marked,54,8,0,1.00
+14992,BBB,Feb 2013,CMA,Computer marked,89,13,0,1.00
+14993,BBB,Feb 2013,CMA,Computer marked,124,18,0,1.00
+14994,BBB,Feb 2013,CMA,Computer marked,159,23,0,1.00
+14995,BBB,Feb 2013,CMA,Computer marked,187,27,0,1.00
+14996,BBB,Oct 2013,TMA,Tutor marked,19,3,0,5.00
+14997,BBB,Oct 2013,TMA,Tutor marked,47,7,0,18.00
+14998,BBB,Oct 2013,TMA,Tutor marked,96,14,0,18.00
+14999,BBB,Oct 2013,TMA,Tutor marked,131,19,0,18.00
+15000,BBB,Oct 2013,TMA,Tutor marked,166,24,0,18.00
+15001,BBB,Oct 2013,TMA,Tutor marked,208,30,0,18.00
+15002,BBB,Oct 2013,Exam,Exam,268,39,1,100.00
+15003,BBB,Oct 2013,CMA,Computer marked,54,8,0,1.00
+15004,BBB,Oct 2013,CMA,Computer marked,96,14,0,1.00
+15005,BBB,Oct 2013,CMA,Computer marked,131,19,0,1.00
+15006,BBB,Oct 2013,CMA,Computer marked,166,24,0,1.00
+15007,BBB,Oct 2013,CMA,Computer marked,208,30,0,1.00
+15008,BBB,Feb 2014,TMA,Tutor marked,12,2,0,5.00
+15009,BBB,Feb 2014,TMA,Tutor marked,40,6,0,18.00
+15010,BBB,Feb 2014,TMA,Tutor marked,82,12,0,18.00
+15011,BBB,Feb 2014,TMA,Tutor marked,117,17,0,18.00
+15012,BBB,Feb 2014,TMA,Tutor marked,152,22,0,18.00
+15013,BBB,Feb 2014,TMA,Tutor marked,194,28,0,18.00
+15014,BBB,Feb 2014,Exam,Exam,234,34,1,100.00
+15015,BBB,Feb 2014,CMA,Computer marked,47,7,0,1.00
+15016,BBB,Feb 2014,CMA,Computer marked,82,12,0,1.00
+15017,BBB,Feb 2014,CMA,Computer marked,117,17,0,1.00
+15018,BBB,Feb 2014,CMA,Computer marked,152,22,0,1.00
+15019,BBB,Feb 2014,CMA,Computer marked,194,28,0,1.00
+15020,BBB,Oct 2014,TMA,Tutor marked,19,3,0,0.00
+15021,BBB,Oct 2014,TMA,Tutor marked,54,8,0,10.00
+15022,BBB,Oct 2014,TMA,Tutor marked,110,16,0,20.00
+15023,BBB,Oct 2014,TMA,Tutor marked,152,22,0,35.00
+15024,BBB,Oct 2014,TMA,Tutor marked,201,29,0,35.00
+15025,BBB,Oct 2014,Exam,Exam,262,38,1,100.00
+24282,CCC,Feb 2014,TMA,Tutor marked,32,5,0,9.00
+24283,CCC,Feb 2014,TMA,Tutor marked,102,15,0,22.00
+24284,CCC,Feb 2014,TMA,Tutor marked,151,22,0,22.00
+24285,CCC,Feb 2014,TMA,Tutor marked,200,29,0,22.00
+24286,CCC,Feb 2014,CMA,Computer marked,18,3,0,2.00
+24287,CCC,Feb 2014,CMA,Computer marked,67,10,0,7.00
+24288,CCC,Feb 2014,CMA,Computer marked,137,20,0,8.00
+24289,CCC,Feb 2014,CMA,Computer marked,207,30,0,8.00
+24290,CCC,Feb 2014,Exam,Exam,241,35,1,100.00
+24291,CCC,Oct 2014,TMA,Tutor marked,32,5,0,9.00
+24292,CCC,Oct 2014,TMA,Tutor marked,109,16,0,22.00
+24293,CCC,Oct 2014,TMA,Tutor marked,158,23,0,22.00
+24294,CCC,Oct 2014,TMA,Tutor marked,207,30,0,22.00
+24295,CCC,Oct 2014,CMA,Computer marked,18,3,0,2.00
+24296,CCC,Oct 2014,CMA,Computer marked,67,10,0,7.00
+24297,CCC,Oct 2014,CMA,Computer marked,144,21,0,8.00
+24298,CCC,Oct 2014,CMA,Computer marked,214,31,0,8.00
+24299,CCC,Oct 2014,Exam,Exam,269,39,1,100.00
+25334,DDD,Feb 2013,TMA,Tutor marked,25,4,0,7.50
+25335,DDD,Feb 2013,TMA,Tutor marked,53,8,0,10.00
+25336,DDD,Feb 2013,TMA,Tutor marked,81,12,0,12.50
+25337,DDD,Feb 2013,TMA,Tutor marked,116,17,0,15.00
+25338,DDD,Feb 2013,TMA,Tutor marked,151,22,0,15.00
+25339,DDD,Feb 2013,TMA,Tutor marked,200,29,0,15.00
+25340,DDD,Feb 2013,Exam,Exam,240,35,0,100.00
+25341,DDD,Feb 2013,CMA,Computer marked,23,4,0,2.00
+25342,DDD,Feb 2013,CMA,Computer marked,51,8,0,3.00
+25343,DDD,Feb 2013,CMA,Computer marked,79,12,0,3.00
+25344,DDD,Feb 2013,CMA,Computer marked,114,17,0,4.00
+25345,DDD,Feb 2013,CMA,Computer marked,149,22,0,4.00
+25346,DDD,Feb 2013,CMA,Computer marked,170,25,0,3.00
+25347,DDD,Feb 2013,CMA,Computer marked,206,30,0,6.00
+25348,DDD,Oct 2013,TMA,Tutor marked,25,4,0,10.00
+25349,DDD,Oct 2013,TMA,Tutor marked,53,8,0,12.50
+25350,DDD,Oct 2013,TMA,Tutor marked,88,13,0,17.50
+25351,DDD,Oct 2013,TMA,Tutor marked,123,18,0,20.00
+25352,DDD,Oct 2013,TMA,Tutor marked,165,24,0,20.00
+25353,DDD,Oct 2013,TMA,Tutor marked,207,30,0,20.00
+25354,DDD,Oct 2013,Exam,Exam,261,38,0,100.00
+25355,DDD,Feb 2014,TMA,Tutor marked,25,4,0,10.00
+25356,DDD,Feb 2014,TMA,Tutor marked,53,8,0,12.50
+25357,DDD,Feb 2014,TMA,Tutor marked,74,11,0,17.50
+25358,DDD,Feb 2014,TMA,Tutor marked,116,17,0,20.00
+25359,DDD,Feb 2014,TMA,Tutor marked,158,23,0,20.00
+25360,DDD,Feb 2014,TMA,Tutor marked,200,29,0,20.00
+25361,DDD,Feb 2014,Exam,Exam,241,35,0,100.00
+25362,DDD,Oct 2014,TMA,Tutor marked,20,3,0,5.00
+25363,DDD,Oct 2014,TMA,Tutor marked,41,6,0,10.00
+25364,DDD,Oct 2014,TMA,Tutor marked,62,9,0,10.00
+25365,DDD,Oct 2014,TMA,Tutor marked,111,16,0,25.00
+25366,DDD,Oct 2014,TMA,Tutor marked,146,21,0,25.00
+25367,DDD,Oct 2014,TMA,Tutor marked,195,28,0,25.00
+25368,DDD,Oct 2014,Exam,Exam,262,38,1,100.00
+30709,EEE,Oct 2013,TMA,Tutor marked,33,5,0,16.00
+30710,EEE,Oct 2013,TMA,Tutor marked,68,10,0,28.00
+30711,EEE,Oct 2013,TMA,Tutor marked,124,18,0,28.00
+30712,EEE,Oct 2013,TMA,Tutor marked,159,23,0,28.00
+30713,EEE,Oct 2013,Exam,Exam,235,34,0,100.00
+30714,EEE,Feb 2014,TMA,Tutor marked,33,5,0,16.00
+30715,EEE,Feb 2014,TMA,Tutor marked,68,10,0,28.00
+30716,EEE,Feb 2014,TMA,Tutor marked,117,17,0,28.00
+30717,EEE,Feb 2014,TMA,Tutor marked,152,22,0,28.00
+30718,EEE,Feb 2014,Exam,Exam,228,33,0,100.00
+30719,EEE,Oct 2014,TMA,Tutor marked,33,5,0,16.00
+30720,EEE,Oct 2014,TMA,Tutor marked,68,10,0,28.00
+30721,EEE,Oct 2014,TMA,Tutor marked,131,19,0,28.00
+30722,EEE,Oct 2014,TMA,Tutor marked,166,24,0,28.00
+30723,EEE,Oct 2014,Exam,Exam,235,34,0,100.00
+34860,FFF,Feb 2013,TMA,Tutor marked,19,3,0,12.50
+34861,FFF,Feb 2013,TMA,Tutor marked,47,7,0,12.50
+34862,FFF,Feb 2013,TMA,Tutor marked,89,13,0,25.00
+34863,FFF,Feb 2013,TMA,Tutor marked,131,19,0,25.00
+34864,FFF,Feb 2013,TMA,Tutor marked,166,24,0,25.00
+34865,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34866,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34867,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34868,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34869,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34870,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34871,FFF,Feb 2013,CMA,Computer marked,222,32,0,0.00
+34872,FFF,Feb 2013,Exam,Exam,222,32,0,100.00
+34873,FFF,Oct 2013,TMA,Tutor marked,19,3,0,12.50
+34874,FFF,Oct 2013,TMA,Tutor marked,47,7,0,12.50
+34875,FFF,Oct 2013,TMA,Tutor marked,96,14,0,25.00
+34876,FFF,Oct 2013,TMA,Tutor marked,131,19,0,25.00
+34877,FFF,Oct 2013,TMA,Tutor marked,173,25,0,25.00
+34878,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34879,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34880,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34881,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34882,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34883,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34884,FFF,Oct 2013,CMA,Computer marked,236,34,0,0.00
+34885,FFF,Oct 2013,Exam,Exam,236,34,0,100.00
+34886,FFF,Feb 2014,TMA,Tutor marked,24,4,0,12.50
+34887,FFF,Feb 2014,TMA,Tutor marked,52,8,0,12.50
+34888,FFF,Feb 2014,TMA,Tutor marked,87,13,0,25.00
+34889,FFF,Feb 2014,TMA,Tutor marked,129,19,0,25.00
+34890,FFF,Feb 2014,TMA,Tutor marked,171,25,0,25.00
+34891,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34892,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34893,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34894,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34895,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34896,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34897,FFF,Feb 2014,CMA,Computer marked,227,33,0,0.00
+34898,FFF,Feb 2014,Exam,Exam,227,33,0,100.00
+34899,FFF,Oct 2014,TMA,Tutor marked,24,4,0,12.50
+34900,FFF,Oct 2014,TMA,Tutor marked,52,8,0,12.50
+34901,FFF,Oct 2014,TMA,Tutor marked,94,14,0,25.00
+34902,FFF,Oct 2014,TMA,Tutor marked,136,20,0,25.00
+34903,FFF,Oct 2014,TMA,Tutor marked,199,29,0,25.00
+34904,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34905,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34906,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34907,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34908,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34909,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34910,FFF,Oct 2014,CMA,Computer marked,241,35,0,0.00
+34911,FFF,Oct 2014,Exam,Exam,241,35,0,100.00
+37415,GGG,Oct 2013,TMA,Tutor marked,61,9,0,0.00
+37416,GGG,Oct 2013,TMA,Tutor marked,124,18,0,0.00
+37417,GGG,Oct 2013,TMA,Tutor marked,173,25,0,0.00
+37418,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37419,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37420,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37421,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37422,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37423,GGG,Oct 2013,CMA,Computer marked,229,33,0,0.00
+37424,GGG,Oct 2013,Exam,Exam,229,33,0,100.00
+37425,GGG,Feb 2014,TMA,Tutor marked,61,9,0,0.00
+37426,GGG,Feb 2014,TMA,Tutor marked,117,17,0,0.00
+37427,GGG,Feb 2014,TMA,Tutor marked,166,24,0,0.00
+37428,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37429,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37430,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37431,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37432,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37433,GGG,Feb 2014,CMA,Computer marked,222,32,0,0.00
+37434,GGG,Feb 2014,Exam,Exam,222,32,0,100.00
+37435,GGG,Oct 2014,TMA,Tutor marked,61,9,0,0.00
+37436,GGG,Oct 2014,TMA,Tutor marked,124,18,0,0.00
+37437,GGG,Oct 2014,TMA,Tutor marked,173,25,0,0.00
+37438,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37439,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37440,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37441,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37442,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37443,GGG,Oct 2014,CMA,Computer marked,229,33,0,0.00
+37444,GGG,Oct 2014,Exam,Exam,229,33,0,100.00
+40087,CCC,Feb 2014,Exam,Exam,241,35,1,100.00
+40088,CCC,Oct 2014,Exam,Exam,269,39,1,100.00

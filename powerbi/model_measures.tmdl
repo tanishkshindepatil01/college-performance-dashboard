@@ -1,0 +1,163 @@
+createOrReplace
+
+	table Measures
+
+		/// Different people. One person can take more than one course.
+		measure 'Students' = DISTINCTCOUNT(fact_enrolment[student_id])
+			formatString: #,0
+
+		/// One student on one course run.
+		measure 'Enrolments' = COUNTROWS(fact_enrolment)
+			formatString: #,0
+
+		/// Passes and distinctions out of everyone who enrolled.
+		measure 'Pass Rate' = DIVIDE(SUM(fact_enrolment[is_passed]), [Enrolments])
+			formatString: 0.0%
+
+		/// Withdrawn out of everyone who enrolled.
+		measure 'Withdrawal Rate' = DIVIDE(SUM(fact_enrolment[is_withdrawn]), [Enrolments])
+			formatString: 0.0%
+
+		/// Failed out of everyone who enrolled.
+		measure 'Fail Rate' = DIVIDE(SUM(fact_enrolment[is_failed]), [Enrolments])
+			formatString: 0.0%
+
+		/// Distinctions out of everyone who enrolled.
+		measure 'Distinction Rate' = DIVIDE(SUM(fact_enrolment[is_distinction]), [Enrolments])
+			formatString: 0.0%
+
+		/// Students who did not withdraw.
+		measure 'Retention Rate' = 1 - [Withdrawal Rate]
+			formatString: 0.0%
+
+		/// Passes out of students who did not withdraw.
+		measure 'Pass Rate of Finishers' = DIVIDE(SUM(fact_enrolment[is_passed]), [Enrolments] - SUM(fact_enrolment[is_withdrawn]))
+			formatString: 0.0%
+
+		/// Same start month, one year earlier.
+		measure 'Pass Rate Previous Year' = VAR ThisYear = SELECTEDVALUE(dim_course_start[start_year]) VAR ThisMonth = SELECTEDVALUE(dim_course_start[start_month]) RETURN CALCULATE([Pass Rate], ALL(dim_course_start), dim_course_start[start_year] = ThisYear - 1, dim_course_start[start_month] = ThisMonth)
+			formatString: 0.0%
+
+		/// Percentage point change on the previous year.
+		measure 'Pass Rate Change' = IF(NOT ISBLANK([Pass Rate Previous Year]), [Pass Rate] - [Pass Rate Previous Year])
+			formatString: +0.0%;-0.0%;0.0%
+
+		/// Work with no score is left out.
+		measure 'Average Score' = AVERAGE(fact_assessment[score])
+			formatString: 0.0
+
+		/// Late work out of tutor marked assignments. Computer marked due dates are not reliable (check Q19).
+		measure 'Late Submission Rate' = DIVIDE(SUM(fact_assessment[is_late]), COUNT(fact_assessment[is_late]))
+			formatString: 0.0%
+
+		/// Students still enrolled at the end of week 6.
+		measure 'Active at Week 6' = SUM(fact_enrolment[is_active_at_week_6])
+			formatString: #,0
+
+		/// Two or more warning signs by week 6.
+		measure 'High Risk Students' = CALCULATE([Enrolments], fact_enrolment[risk_level] = "High") + 0
+			formatString: #,0
+
+		/// High risk out of students active at week 6.
+		measure 'High Risk Rate' = DIVIDE([High Risk Students], [Active at Week 6])
+			formatString: 0.0%
+
+		/// Online clicks shared across everyone who enrolled. TREATAS passes the result and risk filters to the activity table.
+		measure 'Clicks per Enrolment' = DIVIDE(CALCULATE(SUM(fact_weekly_activity[clicks]), TREATAS(VALUES(fact_enrolment[enrolment_key]), fact_weekly_activity[enrolment_key])), [Enrolments])
+			formatString: #,0.0
+
+		/// Data quality checks run.
+		measure 'Checks Run' = COUNTROWS(dq_summary)
+			formatString: 0
+
+		/// Checks that found at least one row.
+		measure 'Checks With Issues' = CALCULATE(COUNTROWS(dq_summary), dq_summary[rows_failed] > 0) + 0
+			formatString: 0
+
+		/// Rows failing a critical check.
+		measure 'Critical Issues' = CALCULATE(SUM(dq_summary[rows_failed]), dq_summary[severity] = "Critical") + 0
+			formatString: #,0
+
+		/// Rows flagged by the checks. One row can be flagged more than once.
+		measure 'Rows Flagged' = SUM(dq_summary[rows_failed])
+			formatString: #,0
+
+		/// Adults (19+) in education and training, England. Apprenticeships not included.
+		measure 'National Learners' = CALCULATE(SUM(fact_national_fe[participation]), fact_national_fe[geographic_level] = "National", fact_national_fe[provision_type] = "Education and Training", fact_national_fe[provider_type] = "Total", fact_national_fe[level] = "Total")
+			formatString: #,0
+
+		/// Adults who achieved. This is not the official achievement rate.
+		measure 'National Achievements' = CALCULATE(SUM(fact_national_fe[achievements]), fact_national_fe[geographic_level] = "National", fact_national_fe[provision_type] = "Education and Training", fact_national_fe[provider_type] = "Total", fact_national_fe[level] = "Total")
+			formatString: #,0
+
+		/// Use with the level column. A learner can count at more than one level.
+		measure 'National Learners by Level' = CALCULATE(SUM(fact_national_fe[participation]), fact_national_fe[geographic_level] = "National", fact_national_fe[provision_type] = "Education and Training", fact_national_fe[provider_type] = "Total", KEEPFILTERS(fact_national_fe[is_total_level] = 0), KEEPFILTERS(fact_national_fe[is_part_of_another_level] = 0))
+			formatString: #,0
+
+		/// Adults in general FE and tertiary colleges.
+		measure 'FE College Learners' = CALCULATE(SUM(fact_national_fe[participation]), fact_national_fe[geographic_level] = "National", fact_national_fe[provision_type] = "Education and Training", fact_national_fe[provider_type] = "General FE College incl Tertiary", fact_national_fe[level] = "Total")
+			formatString: #,0
+
+		/// Adults living in the South West.
+		measure 'South West Learners' = CALCULATE(SUM(fact_national_fe[participation]), fact_national_fe[area] = "South West", fact_national_fe[provision_type] = "Education and Training", fact_national_fe[provider_type] = "Total", fact_national_fe[level] = "Total")
+			formatString: #,0
+
+		column Value
+			isHidden
+			summarizeBy: none
+			sourceColumn: [Value]
+
+		partition Measures = calculated
+			mode: import
+			source = ROW("Value", 0)
+
+	ref table fact_enrolment
+		column risk_order = IF(fact_enrolment[is_active_at_week_6] = 0, 4, 3 - MIN(2, fact_enrolment[has_low_activity] + fact_enrolment[has_missed_work] + fact_enrolment[has_low_score]))
+			dataType: int64
+			isHidden
+			summarizeBy: none
+
+		column risk_level
+			dataType: string
+			summarizeBy: none
+			sourceColumn: risk_level
+			sortByColumn: risk_order
+
+	ref table dim_week
+		column week_name
+			dataType: string
+			summarizeBy: none
+			sourceColumn: week_name
+			sortByColumn: week_key
+
+	ref table dim_course_start
+		column start_name
+			dataType: string
+			summarizeBy: none
+			sourceColumn: start_name
+			sortByColumn: course_start_key
+
+	ref table dq_summary
+		column severity
+			dataType: string
+			summarizeBy: none
+			sourceColumn: severity
+			sortByColumn: severity_order
+
+		column rows_tested
+			dataType: int64
+			formatString: #,0
+			summarizeBy: sum
+			sourceColumn: rows_tested
+
+		column rows_failed
+			dataType: int64
+			formatString: #,0
+			summarizeBy: sum
+			sourceColumn: rows_failed
+
+		column percent_failed
+			dataType: double
+			formatString: 0.00
+			summarizeBy: sum
+			sourceColumn: percent_failed
